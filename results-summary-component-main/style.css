@@ -1,0 +1,90 @@
+.result{
+    font-family:'HankenGrotesk',sans-serif;
+    font-weight: bolder;
+    background-image:linear-gradient(to bottom,hsl(252, 95%, 63%) ,hsl(241, 92%, 65%)  );
+    width:300px;
+    height:500px;
+    border-radius: 15px;
+    padding:50px;
+}
+.summary{
+    font-family: 'HankenGrotesk',sans-serif;
+    font-weight: bolder;
+    background-color: hsl(0, 0%, 100%);
+    width:300px;
+    height:500px;
+    border-radius: 15px;
+    padding:50px;
+}
+.box{
+    display:flex;
+}
+#button{
+    width:300px;
+    height:40px;
+    border-radius:15px;
+    background-color:  hsl(224, 30%, 27%);
+    color:white;
+    font-size: large;
+    margin-top:30px;
+}
+body{
+    background-color: hsl(241, 100%, 89%) ;
+}
+#info1{
+    display:block;
+    background-color: rgb(248, 244, 233) ;
+    width:230px;
+    height:40px;
+    padding-top:15px;
+    border-radius:10px;
+    margin-left:40px;
+}
+#info2{
+    display: block;
+    background-color: rgb(250, 246, 231);
+    width:230px;
+    height:40px;
+    padding-top:15px;
+    border-radius:10px;
+    margin-left:40px;
+}
+#info3{
+    display:block;
+    background-color:rgb(221, 247, 239) ;
+    width:230px;
+    height:40px;
+    padding-top:15px;
+    border-radius:10px;
+    margin-left:40px;
+}
+#info4{
+    display:block;
+    background-color: rgb(235, 231, 247) ;
+    width:230px;
+    height:40px;
+    padding-top:15px;
+    border-radius:10px;
+    margin-left:40px;
+}
+#boxr{
+    display:block;
+    background-image:linear-gradient(to bottom, rgb(73, 31, 189),  hsla(241, 72%, 46%, 0) );
+    width:100px;
+    height:150px;
+    padding-left:55px;
+    padding-top:5px;
+    border-radius:60%;
+    margin-left:60px;
+    color:white;
+}
+@font-face {
+    font-family: 'HankenGrotesk';
+    src: url(./assets/fonts/HankenGrotesk-VariableFont_wght.ttf), format('ttf');
+    font-weight: 400;
+    font-style: normal;
+}
+p{
+    text-align: center;
+    color: rgb(184, 184, 184);
+}
